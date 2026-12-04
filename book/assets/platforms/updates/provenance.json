@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source": {
+    "title": "JupyterLite Ecosystem: Python in the Browser for Learning & Global Health - Expanded with RustGIS, GeoAI, and terrio",
+    "type": "repository-owner-supplied artwork",
+    "filename": "JupyterLite-Ecosystem-1242026.png",
+    "received_date": "2026-12-04",
+    "illustrator": null,
+    "reuse_license": null,
+    "attribution": "Supplied by the repository owner. Separate illustrator and reuse license not specified. Project names and logos retain their respective ownership."
+  },
+  "figure": {
+    "filename": "jupyterlite-ecosystem-rustgis.png",
+    "sha256": "0a374fbb8625290828a5923abfd640f12e5f476a3a76b75e10aff7ed2eb89674",
+    "bytes": 3066255,
+    "width": 1688,
+    "height": 1125,
+    "transformation": "none; byte-for-byte copy",
+    "chapter": "platforms/jupyterlite.md",
+    "figure_id": "JL2",
+    "replaces_displayed_image": "../jupyterlite-ecosystem.png"
+  },
+  "note": "Conceptual ecosystem overview, not a package inventory, dependency specification or demonstrated health outcome. Original July presentation assets and provenance remain unchanged."
+}

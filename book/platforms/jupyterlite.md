@@ -2,9 +2,9 @@
 
 **JupyterLite is a notebook workbench that runs in your web browser.** A notebook combines an explanation, executable code and its results in one document. In this site, Python runs through **Pyodide**, a WebAssembly-based Python runtime: you do not need to install desktop Python or connect to a separate Python server to start the lessons. The website still has to be hosted and its resources downloaded. See the [JupyterLite introduction](https://jupyterlite.readthedocs.io/en/stable/) and [Pyodide overview](https://pyodide.org/en/stable/).
 
-Think of three complementary roles: **JupyterLite is the workbench; [GeoLibre](geolibre.md) is the mapping workspace; [GeoAI](../geoai/primer.md) describes the analytical methods.** Opening either application does not, by itself, perform AI.
+Think of complementary roles: **JupyterLite is the workbench; [GeoLibre](geolibre.md) and [RustGIS](rustgis.md) are mapping workspaces; [GeoAI](../geoai/primer.md) describes the analytical methods.** Opening a mapping application does not, by itself, perform AI.
 
-The figures below come from James L. Tobias's *JupyterLite: Geospatial Data Science and Global Health*, presented **10 July 2026**. They are historical illustrations, not screenshots of this site's current interface. The accompanying explanations and official documentation links were checked on **11 October 2026**.
+The interface and deployment screenshots below come from James L. Tobias's *JupyterLite: Geospatial Data Science and Global Health*, presented **10 July 2026**. They are historical illustrations, not screenshots of this site's current interface. The ecosystem graphic was supplied as an updated replacement on **4 December 2026**, adding RustGIS, GeoAI and terrio. Each figure has its own caption, reading guide and provenance.
 
 ## Read the interface before running code
 
@@ -26,24 +26,34 @@ JupyterLite resembles server-backed JupyterLab, but its computation and file sto
 
 ## How can Python run in a browser?
 
-![Presentation ecosystem diagram connects a learner's URL to JupyterLite, Pyodide, package tools, WebAssembly, geospatial applications including GeoLibre, and publishing options.](../assets/platforms/jupyterlite-ecosystem.png)
+![Updated JupyterLite ecosystem: a URL opens Python through Pyodide and WebAssembly; GeoLibre and RustGIS provide mapping workspaces, terrio provides geospatial data tools, and GeoAI connects analysis to shared learning and global-health applications.](../assets/platforms/updates/jupyterlite-ecosystem-rustgis.png)
 
-*Figure JL2 — Presentation slide 19. Ecosystem graphic supplied in Tobias's presentation; a separate illustrator and reuse license are not specified. Project names and logos remain those of their respective projects. This is a conceptual illustration, not a software dependency specification. [Open full-size graphic](../assets/platforms/jupyterlite-ecosystem.png).*
+*Figure JL2 — Updated ecosystem graphic supplied by the repository owner, 4 December 2026, replacing the displayed slide 19 illustration. The supplied image is reproduced unchanged; a separate illustrator and reuse license are not specified. Project names and logos remain those of their respective projects. This is a conceptual overview, not a software dependency specification or a list of packages installed in this site. [Open full-size graphic](../assets/platforms/updates/jupyterlite-ecosystem-rustgis.png). See the [replacement image provenance](../assets/platforms/updates/provenance.json).*
 
-**Read the picture:** start with the learner at the top. A URL opens the notebook environment, a runtime executes Python, packages provide analytical tools, and results can become maps and learning materials. For this repository, the practical sequence is:
+**Read the picture:** begin at **Access** on the left. Follow the browser runtime across the top; the right-hand column shows related tools for interaction and mapping. The middle groups Python packages and geospatial capabilities. The bottom shows how results can become shared lessons, maps and potential global-health benefits. The numbered areas describe roles in an ecosystem: opening JupyterLite does not automatically launch or install every pictured tool.
+
+| Addition in the updated graphic | What it contributes | Where to explore it |
+|---|---|---|
+| RustGIS | A separate GIS workspace, with a Rust/WebAssembly browser edition | [What is RustGIS?](rustgis.md) and [notebook 22](../notebooks/22_rustgis_geoai_bridge.ipynb): export a GeoAI result as GeoJSON and open it in another map workspace |
+| terrio | Rust-based tools for reading, writing and transforming raster, vector and point-cloud data, with Python and JavaScript/WebAssembly interfaces | [terrio source and documentation](https://github.com/opengeos/terrio); this graphic introduces a companion capability, not a terrio installation in these notebooks |
+| GeoAI | Methods that learn from data with geographic context; the pictured GeoAI Python project also offers imagery workflows | [The GeoAI primer](../geoai/primer.md) and [notebook 06](../notebooks/06_geoai_compatibility.ipynb) explain which examples run in this browser and which need a full Python environment |
+
+For this repository, the practical sequence is:
 
 1. **Load the site:** your browser downloads the JupyterLite application and the published notebooks.
 2. **Start Python:** the Pyodide kernel runs on your device using WebAssembly, a browser-supported execution format.
 3. **Load compatible packages:** notebook setup installs or loads the tools needed by that lesson.
-4. **Run and inspect:** Python computes tables or features; a chart or GeoLibre view makes the results visible.
+4. **Run and inspect:** Python computes tables or features; a chart, GeoLibre view or exported RustGIS layer makes the results visible.
 5. **Keep your work:** download the notebook and any exported files you want to preserve.
 
-```{admonition} Read this historical diagram with three corrections
+```{admonition} Understand the runtime boundaries
 :class: note
 
-**Compiled packages are possible.** The diagram groups NumPy, pandas and SciPy under “Pure Python,” but these include compiled components. Pyodide supplies compatible WebAssembly builds; an arbitrary desktop binary wheel will not work. See [Pyodide](https://pyodide.org/en/stable/).
+**Compiled packages are possible.** NumPy, pandas and SciPy include compiled components. The updated graphic's “Python + compatible Wasm builds” label captures this distinction: Pyodide supplies compatible WebAssembly builds; an arbitrary desktop binary wheel will not work. See [Pyodide](https://pyodide.org/en/stable/).
 
 **Packaging routes are not one installation chain.** In this site's Pyodide kernel, `micropip` installs compatible Python packages. The diagram's Emscripten-forge branch represents another part of the browser-Python ecosystem, not a command that `micropip` automatically executes. JupyterLite also supports separately configured Xeus kernels. See [Pyodide package installation](https://jupyterlite.readthedocs.io/en/stable/howto/pyodide/packages.html) and [kernel choices](https://jupyterlite.readthedocs.io/en/stable/quickstart/using.html#kernels).
+
+**Companion tools have their own runtimes.** RustGIS Web runs in a separate browser app; its native Python bindings are a different route. terrio's WebAssembly support does not establish that its Python package can be installed in this site's Pyodide kernel. The pictured GeoAI project's full imagery workflows use a full Python environment; the browser lessons use their documented compatible methods. See [RustGIS runtime choices](rustgis.md), [terrio](https://github.com/opengeos/terrio) and [GeoAI compatibility](../notebooks/06_geoai_compatibility.ipynb).
 
 **Offline, secure and equitable are design goals, not automatic guarantees.** Live STAC services, package downloads and this site's hosted GeoLibre viewer need connectivity. Test any intended offline workflow explicitly, and consider device capacity, accessibility and data governance.
 ```
@@ -83,6 +93,8 @@ If a cell fails, distinguish the failure before changing the analysis:
 
 Cite **JupyterLite Contributors, *JupyterLite***, with the [official documentation](https://jupyterlite.readthedocs.io/en/stable/) and the version used. Cite **Pyodide contributors, *Pyodide*** separately when describing the Python runtime. JupyterLite is distributed under the [BSD 3-Clause license](https://github.com/jupyterlite/jupyterlite/blob/main/LICENSE); the retained notice is available in [this book's asset directory](../assets/platforms/JUPYTERLITE-LICENSE.txt).
 
-Presentation source: **Tobias, J. L. (2026, July 10). *JupyterLite: Geospatial Data Science and Global Health* [Presentation], slides 11, 17 and 19.** Graphics were extracted from the supplied PPTX and cross-checked against the corresponding PDF. Presentation authorship does not replace credit to the software, documentation or logo creators. The deck and its uncredited ecosystem graphic are not assigned a new open license here. The [provenance manifest](../assets/platforms/provenance.json) records original slide numbers, image members, dimensions and SHA-256 checksums.
+Presentation source for **JL1 and JL3**: **Tobias, J. L. (2026, July 10). *JupyterLite: Geospatial Data Science and Global Health* [Presentation], slides 11 and 17.** These graphics were extracted from the supplied PPTX and cross-checked against the corresponding PDF. The [presentation provenance manifest](../assets/platforms/provenance.json) records original slide numbers, image members, dimensions and SHA-256 checksums; it also preserves the archived slide 19 ecosystem illustration.
+
+Replacement source for **JL2**: **Repository-owner-supplied artwork (2026, December 4). *JupyterLite Ecosystem: Python in the Browser for Learning & Global Health — Expanded with RustGIS, GeoAI, and terrio*.** The [replacement provenance manifest](../assets/platforms/updates/provenance.json) records the exact supplied file's checksum and dimensions separately from the July presentation. Supply of the artwork does not establish illustrator authorship or a new open license. Software, documentation and logo creators retain their respective credits. See [RustGIS creators and citation](rustgis.md), [GeoLibre credits](geolibre.md), [terrio's source, acknowledgements and license](https://github.com/opengeos/terrio), and the [GeoAI project](https://opengeoai.org/). The terrio source was consulted on **4 December 2026**; its inclusion illustrates the wider ecosystem rather than a tested dependency of these lessons.
 
 **Continue:** [What is GeoLibre?](geolibre.md) → [What is GeoAI?](../geoai/primer.md) → [first steps with Python](../learning-guide.md).

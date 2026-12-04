@@ -15,7 +15,7 @@ This book is a set of **live, browser-native geospatial labs**. Each notebook ch
 | What is RustGIS? | A Rust/WebAssembly GIS with a separate browser workspace | [RustGIS: one GeoAI result, two mapping tools](platforms/rustgis.md) |
 | What is GeoAI? | Analytical methods that combine AI with geographic context | [GeoAI: methods, evidence and interpretation](geoai/primer.md) |
 
-The two platform introductions use **seven graphics from James L. Tobias's July 10, 2026 presentation**, with reading guides, slide-level provenance and upstream credits. They distinguish historical screenshots from this repository's current browser workflow. GeoLibre is credited to **Qiusheng Wu and contributors**, with its recommended software citation and separate basemap/data acknowledgements.
+The JupyterLite and GeoLibre introductions use **six graphics from James L. Tobias's July 10, 2026 presentation and an updated ecosystem graphic supplied December 4, 2026**, with reading guides, source provenance and upstream credits. The updated ecosystem includes **RustGIS, GeoAI and terrio**. The chapters distinguish historical screenshots and companion capabilities from this repository's current browser workflow. GeoLibre is credited to **Qiusheng Wu and contributors**, with its recommended software citation and separate basemap/data acknowledgements.
 
 ## GeoAI for global health: a visual field guide
 
