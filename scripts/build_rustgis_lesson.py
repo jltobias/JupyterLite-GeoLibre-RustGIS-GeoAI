@@ -14,7 +14,7 @@ AUTHORED = [
 
 **Question:** can we fit a simple geographic pattern in the browser, then inspect the same result in two mapping tools?
 
-[Read What is RustGIS?](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/platforms/rustgis.html) for the illustrated introduction and credits. Run with **Shift+Enter**, from top to bottom. The data are **20 invented points**, not real facilities or patient locations. No account, API key, Ollama, native Rust or RustGIS installation is required.
+[Read What is RustGIS?](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/platforms/rustgis.html) for the illustrated introduction and credits. Run with **Shift+Enter**, from top to bottom. The data are **20 invented points**, not real facilities or patient locations. No account, API key, Ollama, native Rust or RustGIS installation is required.
 
 ![Python fits groups in JupyterLite; GeoJSON carries the result to separate GeoLibre and RustGIS browser apps.](assets/rustgis/bridge.svg)
 
@@ -122,7 +122,7 @@ For a separate **native CPython 3.12+** environment, the [RustGIS Python documen
 - **RustGIS:** Wu, Q., Rincón Albarracín, J. G., Filho, E., Hofbauer, D., Fitzgerald, M., & Strebel, D. (2026). *RustGIS: A fast, free and open-source GIS in pure Rust for mapping, analyzing and sharing geospatial data.* [Zenodo, doi:10.5281/zenodo.23633281](https://doi.org/10.5281/zenodo.23633281). Apache-2.0; [source and contributors](https://github.com/opengeos/RustGIS). Web launch parameters: [installation documentation, reviewed revision](https://github.com/opengeos/RustGIS/blob/8b322b290448e468c8972df9b1f601d3a72f7d53/docs/installation.md).
 - **Companion teaching context:** James L. Tobias, [JupyterLite-RustGIS](https://github.com/jltobias/JupyterLite-RustGIS), reviewed 2026-10-30. Its notebooks and maps are linked, not copied into this lesson.
 - **DBSCAN implementation:** [scikit-learn DBSCAN reference](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.DBSCAN.html). Geographic distance is interpreted in meters after conversion to angular distance.
-- **GeoLibre:** Qiusheng Wu and contributors; [software, citation and data credits](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/platforms/geolibre.html).
+- **GeoLibre:** Qiusheng Wu and contributors; [software, citation and data credits](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/platforms/geolibre.html).
 
 The synthetic dataset, runtime illustration and lesson are authored for this repository. No external source dataset, health record, RustGIS screenshot or companion artwork is reproduced. Replacing a basemap or viewer does not change data attribution.'''),
 ]

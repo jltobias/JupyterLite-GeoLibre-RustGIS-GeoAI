@@ -127,7 +127,7 @@ class Teaching(unittest.TestCase):
             markdown = "\n".join("".join(c["source"]) for c in notebook["cells"] if c["cell_type"] == "markdown")
             self.assertNotIn("](../advanced/", markdown)
             self.assertNotIn("](../geoai/", markdown)
-            self.assertIn("https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/advanced/ollama-assistant.html", markdown)
+            self.assertIn("https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/advanced/ollama-assistant.html", markdown)
 
     def test_original_accessible_diagrams(self):
         for name, expected in render_all().items():

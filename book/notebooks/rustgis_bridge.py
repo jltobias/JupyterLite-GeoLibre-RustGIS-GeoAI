@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 EARTH_RADIUS_M = 6_371_008.8
-PUBLIC_DATA = "https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/files/data/rustgis-groups.geojson"
+PUBLIC_DATA = "https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/files/data/rustgis-groups.geojson"
 
 
 def sample_sites():
@@ -103,7 +103,7 @@ def export_groups(grouped, directory="exports"):
     data_path = target / "my-rustgis-groups.geojson"
     data_path.write_text(json.dumps(grouped, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     card = {"dataset": "Invented teaching points; not health facilities or patient records",
-            "source": "JupyterLite-GeoLibre-GeoAI notebook 22 / sample_sites()",
+            "source": "JupyterLite-GeoLibre-RustGIS-GeoAI notebook 22 / sample_sites()",
             "data_origin": "Repository-authored synthetic example; no third-party source dataset",
             "coordinate_order": "WGS84 longitude, latitude in degrees",
             "method": "DBSCAN; haversine; min_samples=3; unweighted locations",

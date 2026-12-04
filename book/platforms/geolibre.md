@@ -51,7 +51,7 @@ GeoLibre combines work from many projects; see its [dependency acknowledgements]
 
 ### What this repository actually runs
 
-The notebooks use the repository's [`geolibre_lite.LiteMap` adapter](https://github.com/jltobias/JupyterLite-GeoLibre-GeoAI/blob/main/book/notebooks/geolibre_lite.py), often imported under the name `Map`. It uses GeoLibre's project/layer builders and sends the project to the hosted GeoLibre viewer through its [embedding interface](https://geolibre.app/user-guide/embedding/). It does not start a local Python web server.
+The notebooks use the repository's [`geolibre_lite.LiteMap` adapter](https://github.com/jltobias/JupyterLite-GeoLibre-RustGIS-GeoAI/blob/main/book/notebooks/geolibre_lite.py), often imported under the name `Map`. It uses GeoLibre's project/layer builders and sends the project to the hosted GeoLibre viewer through its [embedding interface](https://geolibre.app/user-guide/embedding/). It does not start a local Python web server.
 
 | Part | Where it runs | Practical consequence |
 |---|---|---|

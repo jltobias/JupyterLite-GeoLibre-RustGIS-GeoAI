@@ -49,7 +49,7 @@ Your browser may separately request **Local Network Access** permission. Grant i
 | [19 · Chat to a validated map plan](../notebooks/19_ollama_chat_to_map.ipynb) | Optional local inference; JSON validation; dry run; human approval | The supplied `>=39` request selects **7** cells |
 | [20 · Follow-up and evidence review](../notebooks/20_ollama_evidence_review.ipynb) | Carry forward state; compare results; reject bad plans; use the perspectives card | Raising the threshold to `>=41` leaves **4** cells |
 
-[Open the public synthetic project directly in GeoLibre](https://web.geolibre.app/?url=https%3A%2F%2Fjltobias.github.io%2FJupyterLite-GeoLibre-GeoAI%2Flite%2Ffiles%2Fdata%2Follama-demo.geolibre.json). The `url` parameter is GeoLibre's documented project-loading mechanism, not an AI integration. [Embedding and sharing](https://geolibre.app/user-guide/embedding/).
+[Open the public synthetic project directly in GeoLibre](https://web.geolibre.app/?url=https%3A%2F%2Fjltobias.github.io%2FJupyterLite-GeoLibre-RustGIS-GeoAI%2Flite%2Ffiles%2Fdata%2Follama-demo.geolibre.json). The `url` parameter is GeoLibre's documented project-loading mechanism, not an AI integration. [Embedding and sharing](https://geolibre.app/user-guide/embedding/).
 
 All three notebooks default to **no local-service requests**. Lab 18 requires `LIVE_CONNECT=True` to probe; labs 19–20 require `LIVE_MODEL=True` for inference. Default plans are authored fixtures, never presented as model outputs. The code clears old proposals before a new request, fails rather than silently substituting a fixture, and labels the response source. CI executes the offline paths; live behavior is checked separately and is model/machine dependent.
 

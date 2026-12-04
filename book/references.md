@@ -49,7 +49,7 @@ The 24 SVGs in `book/assets/geoai/` are original conceptual illustrations author
 
 **Image credit: © Esri.** Both PNGs are retained unchanged in `book/assets/esri/`; the [provenance manifest](assets/esri/provenance.json) records the source URLs, dimensions and SHA-256 hashes. The [notebook 00 starter](notebooks/00_geolibre_quickstart.ipynb) uses identical copies bundled under `notebooks/assets/esri/` for JupyterLite, with the same source credits. They are not part of the 24 original SVG teaching diagrams. Copyright remains with Esri; the repository's software license does not relicense these images, and no Esri endorsement is implied. Figure captions give source links; reading guides and notebook comparisons are this book's interpretation.
 
-The canonical data-source register for this project is [`DATA_SOURCES.md`](https://github.com/jltobias/JupyterLite-GeoLibre-GeoAI/blob/main/DATA_SOURCES.md).
+The canonical data-source register for this project is [`DATA_SOURCES.md`](https://github.com/jltobias/JupyterLite-GeoLibre-RustGIS-GeoAI/blob/main/DATA_SOURCES.md).
 
 (thinking-and-connection-books)=
 ## Books on thinking and human connection

@@ -1,6 +1,6 @@
 # Learn from GeoAI with Python
 
-**Qiusheng Wu's [GeoAI with Python](https://book.opengeoai.org/) provides the source examples for this companion lesson.** We bring selected code into a small browser exercise and link to the author's complete workflows. Start with [notebook 23](../notebooks/23_geoai_book_browser_examples.ipynb), or [launch it in JupyterLite](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/lab/index.html?path=23_geoai_book_browser_examples.ipynb).
+**Qiusheng Wu's [GeoAI with Python](https://book.opengeoai.org/) provides the source examples for this companion lesson.** We bring selected code into a small browser exercise and link to the author's complete workflows. Start with [notebook 23](../notebooks/23_geoai_book_browser_examples.ipynb), or [launch it in JupyterLite](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/lab/index.html?path=23_geoai_book_browser_examples.ipynb).
 
 **Citation:** Wu, Q. (2026). *GeoAI with Python: A Practical Guide to Open-Source Geospatial AI*. Independently published. PDF ISBN 979-8993859729; print ISBN 979-8253507414. [Book](https://book.opengeoai.org/) · [reviewed code revision](https://github.com/giswqs/GeoAI-Book/tree/245f4ecdeac0a19cdf89713f3dbcb6fd93daebb0). Adapted code is credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); [changes and source-cell attribution](../notebooks/assets/geoai-book/ATTRIBUTION.md) accompany the notebook and helper.
 
@@ -8,7 +8,7 @@
 
 ![Four original teaching panels show metadata discovery, a pixel difference rule, classification with a held-out test and export with attribution.](../notebooks/assets/learning/23/infographic.svg)
 
-**Read the picture:** discovery chooses candidate data; comparison applies a transparent rule; classification fits labeled examples; explanation records what the result can support. Only the classifier is fitted in this lesson. The schematic is original course artwork, not a figure from Wu's book. [Watch the captioned walkthrough](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/files/assets/learning/23/watch.html).
+**Read the picture:** discovery chooses candidate data; comparison applies a transparent rule; classification fits labeled examples; explanation records what the result can support. Only the classifier is fitted in this lesson. The schematic is original course artwork, not a figure from Wu's book. [Watch the captioned walkthrough](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/files/assets/learning/23/watch.html).
 
 | Source example by Wu | What notebook 23 runs | What changes for the browser |
 |---|---|---|

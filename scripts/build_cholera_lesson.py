@@ -22,7 +22,7 @@ AUTHORED = [
 
 **Can a model find nearby groups before we reveal the pumps?**
 
-Use the [five-minute presentation walkthrough](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/presentations/cholera-five-minutes.html) first. It has saved views for a talk; this notebook performs the actual Python calculations. Run cells from top to bottom with **Shift+Enter**. No AI account, API key, Ollama or live outbreak-data service is needed.
+Use the [five-minute presentation walkthrough](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/presentations/cholera-five-minutes.html) first. It has saved views for a talk; this notebook performs the actual Python calculations. Run cells from top to bottom with **Shift+Enter**. No AI account, API key, Ollama or live outbreak-data service is needed.
 
 **JupyterLite** runs the Python workbench in your browser. **DBSCAN** supplies a small machine-learning method. **GeoLibre** provides an optional interactive map. The tile-free analytical views work even when the external map viewer is unavailable, after the notebook and packages have loaded.
 
@@ -114,7 +114,7 @@ redraw()
 
 **Say:** “GeoLibre helps us explore the result; the clustering was performed by Python.” Set `SHOW_GEOLIBRE=True` and run the next cell when internet access is available. It uses the current distance and pump-checkbox settings. **Rerun this cell after changing those controls**; this separate map is not automatically synchronized.
 
-The hosted GeoLibre viewer and its basemap use the network and receive this public historical layer. The optional package installation can take time; rehearse beforehand. A local `.geolibre.json` file is not published until you download/share it. You can also [open the bundled 50-meter project with pumps in full GeoLibre](https://web.geolibre.app/?url=https%3A%2F%2Fjltobias.github.io%2FJupyterLite-GeoLibre-GeoAI%2Flite%2Ffiles%2Fdata%2Fcholera-demo.geolibre.json). That link is a fixed saved project, not your current slider state.'''),
+The hosted GeoLibre viewer and its basemap use the network and receive this public historical layer. The optional package installation can take time; rehearse beforehand. A local `.geolibre.json` file is not published until you download/share it. You can also [open the bundled 50-meter project with pumps in full GeoLibre](https://web.geolibre.app/?url=https%3A%2F%2Fjltobias.github.io%2FJupyterLite-GeoLibre-RustGIS-GeoAI%2Flite%2Ffiles%2Fdata%2Fcholera-demo.geolibre.json). That link is a fixed saved project, not your current slider state.'''),
 ('code', '''
 SHOW_GEOLIBRE = False  # Optional hosted map; the analytical lesson above needs no map service.
 cholera_map = None
@@ -151,7 +151,7 @@ John Snow used interviews and other investigative evidence, not machine learning
 - **Historical interpretation:** CDC (2004), [150th Anniversary of John Snow and the Pump Handle](https://www.cdc.gov/Mmwr/preview/mmwrhtml/mm5334a1.htm). Interviews and water-use evidence extended beyond a spatial pattern.
 - **GeoLibre:** Qiusheng Wu and contributors; [official citation](https://geolibre.app/citation/), [Zenodo DOI 10.5281/zenodo.20785400](https://doi.org/10.5281/zenodo.20785400). The point maps without streets are newly computed analytical views, not screenshots of Snow's original map. Preserve any basemap credits in the hosted viewer.
 
-Sources reviewed 11 October 2026. Next: compare this example with [What is GeoAI?](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/geoai/primer.html) and [outbreak-response applications](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/geoai/outbreaks.html).'''),
+Sources reviewed 11 October 2026. Next: compare this example with [What is GeoAI?](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/geoai/primer.html) and [outbreak-response applications](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/geoai/outbreaks.html).'''),
 ]
 
 

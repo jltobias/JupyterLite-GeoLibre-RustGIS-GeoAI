@@ -26,7 +26,7 @@ from learning_content import LESSONS, PROFILES
 ROOT = Path(__file__).resolve().parents[1]
 NOTEBOOKS = ROOT / "book/notebooks"
 ASSETS = NOTEBOOKS / "assets/learning"
-PUBLISHED = "https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI"
+PUBLISHED = "https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI"
 SPLASH_START = "<!-- BEGIN REPOSITORY SPLASH -->"
 SPLASH_END = "<!-- END REPOSITORY SPLASH -->"
 SPLASH = (SPLASH_START + "\n"

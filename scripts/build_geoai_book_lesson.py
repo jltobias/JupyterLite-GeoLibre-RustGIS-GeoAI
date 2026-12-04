@@ -13,7 +13,7 @@ AUTHORED = [
 
 **Question:** what changes when we move from finding imagery, to applying a rule, to learning a classifier?
 
-These are **adaptations of code by Qiusheng Wu** in *GeoAI with Python: A Practical Guide to Open-Source Geospatial AI* (2026), [book.opengeoai.org](https://book.opengeoai.org/). Adapted code is credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Read the [companion chapter](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/advanced/geoai-book.html) and the bundled [attribution and changes](assets/geoai-book/ATTRIBUTION.md).
+These are **adaptations of code by Qiusheng Wu** in *GeoAI with Python: A Practical Guide to Open-Source Geospatial AI* (2026), [book.opengeoai.org](https://book.opengeoai.org/). Adapted code is credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Read the [companion chapter](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/advanced/geoai-book.html) and the bundled [attribution and changes](assets/geoai-book/ATTRIBUTION.md).
 
 The default run uses **invented catalog records, invented pixels and invented six-number feature vectors**. It does not download satellite imagery or run a foundation model. It does run real array operations, cosine retrieval and a scikit-learn classifier. Package loading needs internet on first use; the default data are created locally. Run every cell in order with **Shift+Enter**.'''),
 ('code', '''

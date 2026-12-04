@@ -73,4 +73,4 @@ Read [What is RustGIS?](../platforms/rustgis.md) to distinguish RustGIS Web from
 - **Heat, flood or environmental exposure:** 03 → 04 → 12 → 14 → 16. Distinguish pixels, time series, rules, terrain and statistical results. Read [climate–health pathways](climate-health.md).
 - **Decision makers:** this atlas → 16 → 17. Ask what is observed, modeled, assumed and missing. Read [responsible program decisions](climate-society.md).
 
-For every notebook, predict one result, run the relevant cells, change one assumption, and explain what changed. The [captioned visual learning library](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/files/assets/learning/index.html) provides short videos, transcripts and teaching cartoons without launching Python.
+For every notebook, predict one result, run the relevant cells, change one assumption, and explain what changed. The [captioned visual learning library](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/files/assets/learning/index.html) provides short videos, transcripts and teaching cartoons without launching Python.

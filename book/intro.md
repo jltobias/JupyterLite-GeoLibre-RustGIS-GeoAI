@@ -2,7 +2,7 @@
 
 This book is a set of **live, browser-native geospatial labs**. Each notebook chapter can be read as documentation or launched into a writable JupyterLite session with no local Python installation.
 
-**Launch the lab:** [https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/lab/index.html](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/lab/index.html)
+**Launch the lab:** [https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/lab/index.html](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/lab/index.html)
 
 **Presenting to beginners?** Start with [five minutes: from John Snow’s map to GeoAI](presentations/cholera-five-minutes.md). Map historical locations, fit geographic groups, reveal pumps and ask what evidence is missing. The chapter has presentation controls and static backups; [notebook 21](notebooks/21_cholera_geoai_first_steps.ipynb) performs the actual browser-based learning step.
 
@@ -47,7 +47,7 @@ Two presentation-informed chapters connect the lessons to [digital twins and age
 
 ## Learn through the code
 
-**New to Python or GeoAI?** Start with the [illustrated learning guide](learning-guide.md). Every notebook now includes an infographic, a short captioned video with a transcript, a teaching cartoon and a reading guide before each code cell. The [visual learning library](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/files/assets/learning/index.html) works without a Python kernel.
+**New to Python or GeoAI?** Start with the [illustrated learning guide](learning-guide.md). Every notebook now includes an infographic, a short captioned video with a transcript, a teaching cartoon and a reading guide before each code cell. The [visual learning library](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/files/assets/learning/index.html) works without a Python kernel.
 
 ## Choose a notebook or visual
 

@@ -69,7 +69,7 @@ For this repository, the practical sequence is:
 | Activity | Where it happens in this project | What changes |
 |---|---|---|
 | Read | This Jupyter Book | Nothing is executed by reading a page |
-| Experiment | [The live JupyterLite lab](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/lab/index.html) | Your browser's editable notebook and kernel state |
+| Experiment | [The live JupyterLite lab](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/lab/index.html) | Your browser's editable notebook and kernel state |
 | Preserve | Download action and notebook exports | Files you deliberately save to your device |
 | Publish | Source repository, commit/push, Pages workflow | The shared book and the notebooks offered to future readers |
 

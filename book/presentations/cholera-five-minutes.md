@@ -4,7 +4,7 @@
 
 Start here if your audience is new to JupyterLite, GeoLibre and GeoAI. This modern teaching extension uses the historical data in [PHI-Case-Studies’ 1854 cholera demonstration](https://github.com/PHI-Case-Studies/Jupyterlite-1854-Cholera-Basic/tree/476f6dd5a8430e6eb823e79614fda1d7e12a78fb). It does **not** suggest that John Snow used AI or that a spatial cluster proves what caused an outbreak.
 
-[**Open the presentation controls in a full page**](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/files/assets/cholera/presentation.html) · [Read notebook 21](../notebooks/21_cholera_geoai_first_steps.ipynb) · [Run notebook 21 in JupyterLite](https://jltobias.github.io/JupyterLite-GeoLibre-GeoAI/lite/lab/index.html?path=21_cholera_geoai_first_steps.ipynb)
+[**Open the presentation controls in a full page**](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/files/assets/cholera/presentation.html) · [Read notebook 21](../notebooks/21_cholera_geoai_first_steps.ipynb) · [Run notebook 21 in JupyterLite](https://jltobias.github.io/JupyterLite-GeoLibre-RustGIS-GeoAI/lite/lab/index.html?path=21_cholera_geoai_first_steps.ipynb)
 
 ## Three tools, three different jobs
 
@@ -54,7 +54,7 @@ There is **no pump table in the model inputs**. `DEATHS` is summed afterward for
 
 Open notebook 21 and run from top to bottom with **Shift+Enter**. The first cell loads packages; do this before the talk. The slider recomputes DBSCAN in Python. The checkbox reveals pumps as context. No model account, API key or Ollama is needed. The data are bundled; initial site/package loading still needs connectivity or a previously populated cache.
 
-The optional final cell opens GeoLibre when `SHOW_GEOLIBRE=True`. Rerun that cell after changing the notebook controls. Alternatively, [open the bundled 50-meter GeoLibre project](https://web.geolibre.app/?url=https%3A%2F%2Fjltobias.github.io%2FJupyterLite-GeoLibre-GeoAI%2Flite%2Ffiles%2Fdata%2Fcholera-demo.geolibre.json). This fixed project includes pumps and does not follow the presentation controls. It uses the hosted viewer and basemap, so it needs network access. GeoLibre is created by **Qiusheng Wu and contributors**; see the [official citation](https://geolibre.app/citation/) and [Zenodo record](https://doi.org/10.5281/zenodo.20785400).
+The optional final cell opens GeoLibre when `SHOW_GEOLIBRE=True`. Rerun that cell after changing the notebook controls. Alternatively, [open the bundled 50-meter GeoLibre project](https://web.geolibre.app/?url=https%3A%2F%2Fjltobias.github.io%2FJupyterLite-GeoLibre-RustGIS-GeoAI%2Flite%2Ffiles%2Fdata%2Fcholera-demo.geolibre.json). This fixed project includes pumps and does not follow the presentation controls. It uses the hosted viewer and basemap, so it needs network access. GeoLibre is created by **Qiusheng Wu and contributors**; see the [official citation](https://geolibre.app/citation/) and [Zenodo record](https://doi.org/10.5281/zenodo.20785400).
 
 ### Static presentation backup
 

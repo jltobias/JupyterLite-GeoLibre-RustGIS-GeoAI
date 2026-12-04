@@ -10,7 +10,7 @@ sphinx:
 execute:
   execute_notebooks: "off"
 repository:
-  url: "https://github.com/jltobias/JupyterLite-GeoLibre-GeoAI"
+  url: "https://github.com/jltobias/JupyterLite-GeoLibre-RustGIS-GeoAI"
   path_to_book: "book"
   branch: "main"
 html:
