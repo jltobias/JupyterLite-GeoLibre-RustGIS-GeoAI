@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "author": "Qiusheng Wu",
+  "title": "GeoAI with Python: A Practical Guide to Open-Source Geospatial AI",
+  "year": 2026,
+  "book_url": "https://book.opengeoai.org/",
+  "repository": "https://github.com/giswqs/GeoAI-Book",
+  "revision": "245f4ecdeac0a19cdf89713f3dbcb6fd93daebb0",
+  "accessed": "2026-12-04",
+  "adapted_code_license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_note": "Book homepage and README specify CC BY 4.0 for code; upstream root LICENSE contains CC0. This adaptation retains the explicit book code attribution requirements. Book text and images are not reused.",
+  "cell_numbering": "zero-based index in notebook cells array at the pinned revision",
+  "sources": [
+    {
+      "path": "book/data/download-data.ipynb",
+      "git_blob_sha": "2ddeffb02508e24c42b81b2ee73b39c560696324",
+      "cells": [6, 8],
+      "chapter_url": "https://book.opengeoai.org/book/data/download-data/",
+      "adaptation": "Notebook 23 metadata recipe and inspection; local invented fixtures, optional live GET, no imagery downloads"
+    },
+    {
+      "path": "book/core_tasks/change-detection.ipynb",
+      "git_blob_sha": "07886a0f121a6b34ad3c6419833d24c18206ca51",
+      "cells": [2, 3],
+      "chapter_url": "https://book.opengeoai.org/book/core-tasks/change-detection/",
+      "adaptation": "Notebook 23 differencing and plots; invented paired arrays, valid-pixel mask and fixture-only metrics"
+    },
+    {
+      "path": "book/advanced/foundation-models.ipynb",
+      "git_blob_sha": "fd204b44529f644e9a9ceea9601eaf5e4aa3ef4b",
+      "cells": [23, 24, 28, 29],
+      "chapter_url": "https://book.opengeoai.org/book/advanced/foundation-models/",
+      "adaptation": "Notebook 23 cosine retrieval, coordinate plot and KNN; invented vectors, NumPy/sklearn, self-match exclusion and spatial holdout"
+    }
+  ],
+  "default_inputs": "Invented metadata, 32x32 NIR-like arrays, 48 six-dimensional vectors and coordinates; seed 42. No upstream datasets or model weights.",
+  "live_metadata": "Explicitly enabled Microsoft Planetary Computer request only; one bounded page, no fallback fabricated response"
+}

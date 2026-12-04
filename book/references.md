@@ -1,5 +1,13 @@
 # References and data-source register
 
+## GeoAI with Python: adapted code examples
+
+**Wu, Q. (2026). *GeoAI with Python: A Practical Guide to Open-Source Geospatial AI*. Independently published.** PDF edition ISBN 979-8993859729; print edition ISBN 979-8253507414. [Book and recommended citation](https://book.opengeoai.org/) · [code repository at reviewed revision](https://github.com/giswqs/GeoAI-Book/tree/245f4ecdeac0a19cdf89713f3dbcb6fd93daebb0). Accessed **4 December 2026**.
+
+The [companion chapter](advanced/geoai-book.md) and [notebook 23](notebooks/23_geoai_book_browser_examples.ipynb) adapt code from [Downloading Remote Sensing Data](https://book.opengeoai.org/book/data/download-data/), [Change Detection](https://book.opengeoai.org/book/core-tasks/change-detection/) and [Satellite Embeddings](https://book.opengeoai.org/book/advanced/foundation-models/). Their per-section credits link each original. Changes include invented inputs, explicit validity masks, NumPy/sklearn replacements for full GeoAI calls, an optional asynchronous metadata request, a spatial test strip and a provenance export. Semantic segmentation is linked as further study only.
+
+Adapted code retains Wu's attribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), following the book's explicit code-reuse statement. Its root LICENSE contains CC0; the [source notice](notebooks/assets/geoai-book/ATTRIBUTION.md) records both without dropping attribution. The [manifest](notebooks/assets/geoai-book/provenance.json) identifies the revision, source cells and Git blob identifiers. No book prose, figures, screenshots, datasets or weights are copied. New plots use invented teaching data; proposed global-health uses are this course's interpretation, not demonstrated health outcomes or author endorsement.
+
 ## JupyterLite and GeoLibre platform introductions
 
 The illustrated [JupyterLite](platforms/jupyterlite.md) and [GeoLibre](platforms/geolibre.md) chapters contain figure-level credits and official documentation links. Six displayed PNGs were extracted unchanged from **Tobias, J. L. (2026, July 10). *JupyterLite: Geospatial Data Science and Global Health* [Presentation]**, supplied as PPTX and PDF. Slides 11 and 17 support the JupyterLite chapter; slides 38, 39, 41 and 42 support GeoLibre. Those source links were checked **11 October 2026**. The original presentation date is distinct from this book's update date.

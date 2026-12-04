@@ -1,8 +1,8 @@
-# What do all 23 notebooks actually demonstrate?
+# What do all 24 notebooks actually demonstrate?
 
 Use this atlas to connect a program question to a method, then read the notebook's code guides. **The potential health uses below are transfer exercises, not health analyses already performed by these notebooks.** Adding disease names to a map does not validate a health application.
 
-![Four learning stages place all 23 notebooks into orientation, pattern learning, assumption testing and accountable interpretation.](../assets/geoai/notebook-atlas.svg)
+![Four learning stages place all 24 notebooks into orientation, pattern learning, assumption testing and accountable interpretation.](../assets/geoai/notebook-atlas.svg)
 
 **Read the picture:** this is a learning sequence, not a ranking of sophistication. A transparent route calculation can be more useful than an unsuitable AI model. The model-fitting labs use small browser-compatible methods; the optional external-model path is separate.
 
@@ -63,6 +63,8 @@ Use the [advanced chapter](../advanced/ollama-assistant.md) for the full native 
 Read [What is RustGIS?](../platforms/rustgis.md) to distinguish RustGIS Web from its native Python bindings. Changing the map renderer or projection does not refit the model.
 
 ## Choose a small learning route
+
+**[23 · GeoAI Book browser examples](../notebooks/23_geoai_book_browser_examples.ipynb):** code adapted with attribution from Qiusheng Wu's *[GeoAI with Python](https://book.opengeoai.org/)* (2026): STAC metadata selection, a pixel-difference rule, cosine retrieval and KNN classification. Default records, arrays and representations are invented; only KNN fits a model here. No satellite foundation model runs. The [companion chapter](../advanced/geoai-book.md) identifies modifications and links the original full-Python workflows; adapted code is credited under CC BY 4.0.
 
 - **First encounter with GeoAI:** five-minute walkthrough → 21 → 00. See a small fitted model first, then explore mapping tools.
 

@@ -27,7 +27,7 @@ The JupyterLite and GeoLibre introductions use **six graphics from James L. Tobi
 |---|---|
 | How is GeoAI related to AI and GIS? | [What is GeoAI?](geoai/primer.md) |
 | How do maps become model inputs and trustworthy results? | [How GeoAI works](geoai/how-it-works.md) |
-| Which notebooks actually fit models? | [All 23 notebooks: method and interpretation atlas](geoai/notebook-atlas.md) |
+| Which notebooks actually fit models? | [All 24 notebooks: method and interpretation atlas](geoai/notebook-atlas.md) |
 | How could PEPFAR, HIV and TB programs benefit? | [Service continuity, denominators and referral networks](geoai/hiv-tb.md) |
 | What about polio, malaria, Ebola and emergencies? | [Disease programs and response operations](geoai/outbreaks.md) |
 | How do heat, floods, food, water and air connect to health? | [Climate–health pathways](geoai/climate-health.md) |
@@ -51,7 +51,7 @@ Two presentation-informed chapters connect the lessons to [digital twins and age
 
 ## Choose a notebook or visual
 
-The [visual resource guide](visual-library.md) pairs **Read / Run / Watch / Infographic / Cartoon** links for all 23 notebooks. It also indexes 2D maps, 3D terrain, scenario animation, time-series charts and story-led interpretation, with clear evidence limits.
+The [visual resource guide](visual-library.md) pairs **Read / Run / Watch / Infographic / Cartoon** links for all 24 notebooks. It also indexes 2D maps, 3D terrain, scenario animation, time-series charts and story-led interpretation, with clear evidence limits.
 
 Start with **00 → 01 → 02** for maps and clustering; **03 → 13** for imagery; **14** for terrain; **12 → 15** for synthetic experiments with optional Astra assistance; **16** for report interpretation; and **17** for a facilitated discussion.
 
@@ -85,3 +85,7 @@ These labs therefore use the **browser-native subset of the GeoAI workflow**: cl
 ## Data ethics and reproducibility
 
 The notebooks use public data and avoid hidden credentials. All sources, licenses, fixed example dates, mirrors, and citation guidance are collected in the repository's `DATA_SOURCES.md` and repeated in the relevant lab.
+
+## Learn from the GeoAI Book
+
+Explore [code examples adapted from Qiusheng Wu's GeoAI with Python](advanced/geoai-book.md) in [notebook 23](notebooks/23_geoai_book_browser_examples.ipynb). Compare metadata discovery, a transparent change rule and a fitted classifier using invented teaching inputs. Source-specific credits, modification notes and links to the original full-Python notebooks accompany the lesson.

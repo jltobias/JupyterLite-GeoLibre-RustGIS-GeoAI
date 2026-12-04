@@ -692,3 +692,5 @@ from cholera_learning_content import extend as _extend_cholera
 _extend_cholera(LESSONS, PROFILES, step, profile)
 from rustgis_learning_content import extend as _extend_rustgis
 _extend_rustgis(LESSONS, PROFILES, step, profile)
+from geoai_book_learning_content import extend as _extend_geoai_book
+_extend_geoai_book(LESSONS, PROFILES, step, profile)

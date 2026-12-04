@@ -19,6 +19,7 @@ chapters:
   - file: futures/digital-twins
   - file: futures/map-encryption
   - file: advanced/ollama-assistant
+  - file: advanced/geoai-book
   - file: notebooks/00_geolibre_quickstart
   - file: notebooks/01_worldpop_h3
   - file: notebooks/02_census_geoai_counties
@@ -42,4 +43,5 @@ chapters:
   - file: notebooks/20_ollama_evidence_review
   - file: notebooks/21_cholera_geoai_first_steps
   - file: notebooks/22_rustgis_geoai_bridge
+  - file: notebooks/23_geoai_book_browser_examples
   - file: references

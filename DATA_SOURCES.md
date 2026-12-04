@@ -1,5 +1,13 @@
 # Data and software source register
 
+## GeoAI Book browser adaptations (2026-12-04)
+
+- **Source and citation:** Wu, Q. (2026). *GeoAI with Python: A Practical Guide to Open-Source Geospatial AI*. Independently published. PDF ISBN 979-8993859729; print ISBN 979-8253507414. [Book](https://book.opengeoai.org/); [reviewed source revision 245f4ecdeac0a19cdf89713f3dbcb6fd93daebb0](https://github.com/giswqs/GeoAI-Book/tree/245f4ecdeac0a19cdf89713f3dbcb6fd93daebb0).
+- **Adaptations:** notebook 23, `geoai_book_examples.py` and its notebook generator adapt STAC search/inspection, NIR differencing and plotting, cosine retrieval and KNN classification. [Attribution and exact source cells](book/notebooks/assets/geoai-book/ATTRIBUTION.md); [machine-readable provenance](book/notebooks/assets/geoai-book/provenance.json). The Book chapter and notebook cite the source at each use.
+- **Default data:** invented catalog records, aligned 32x32 NIR-like arrays and 48 invented locations with six-dimensional feature vectors, seed 42. They are not upstream data, pretrained embeddings, real land cover or observations of health outcomes. Local fixture truth, masks, split and baseline are explicit. No data assets, models, weights or book artwork are redistributed.
+- **Optional live request:** one explicitly enabled Microsoft Planetary Computer STAC metadata page with collection, bbox, date, cloud and limit parameters. Results are labeled live; failures are reported rather than replaced with fixtures. No imagery assets are downloaded or signed.
+- **Terms:** adapted code is credited under the book's explicit [CC BY 4.0 code statement](https://book.opengeoai.org/#licensing-and-copyright). The root LICENSE contains CC0; this discrepancy is recorded in the notice. Existing repository MIT terms do not remove source attribution. Explanations and schematic media are authored locally; plots are calculated from the invented inputs. Full-scale workflows are linked separately, not represented as executed in Pyodide.
+
 Original source register reviewed: **2026-09-29**. Visual learning labs and Astra references added: **2026-10-02**.
 
 This file is the consolidated citation and provenance register for the JupyterLite/GeoLibre/GeoAI examples. Each notebook also contains a concise citation section.

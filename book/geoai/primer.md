@@ -1,5 +1,7 @@
 # What is GeoAI?
 
+**Learn from the GeoAI Book:** [Qiusheng Wu's *GeoAI with Python* (2026)](https://book.opengeoai.org/) supplies selected code examples for our [companion chapter](../advanced/geoai-book.md) and [notebook 23](../notebooks/23_geoai_book_browser_examples.ipynb). Try metadata discovery, a transparent change rule, representation similarity and a small fitted classifier. These browser adaptations use invented teaching inputs and identify each modification; adapted code is credited to Wu under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [reference register](../references.md) and [attribution notice](../notebooks/assets/geoai-book/ATTRIBUTION.md) provide the full citation and source revision. No book illustrations or prose are reproduced.
+
 Looking for the tools rather than the methods? [What is JupyterLite?](../platforms/jupyterlite.md) introduces the browser workbench; [What is GeoLibre?](../platforms/geolibre.md) introduces the mapping workspace. GeoAI is the analytical idea, not another name for either application.
 
 **GeoAI uses artificial-intelligence methods with geographic data and reasoning.** It asks not only “what pattern is present?” but also “where, when, at what scale, and connected to what?” Geography changes the inputs, interpretation and testing of a model. This introduction follows the broad definition used in [USGS GeoAI research](https://www.usgs.gov/publications/geoai-us-geological-survey-topographic-mapping).
